@@ -14,6 +14,16 @@ limitations under the License.
 */
 
 // +k8s:openapi-gen=true
+
+// Package v1alpha1 contains the Kubernetes API types for the BlanketOps
+// Environments ServiceUnit resource (v1alpha1).
+//
+// The ServiceUnit CRD is a Kubernetes-native envelope around a transport-agnostic
+// ServiceUnit contract. It represents a single declarative deployable workload
+// layout with either a static image or a build reference. It materializes as a
+// Kubernetes Deployment/Service or Knative Service depending on the target
+// runtime. The canonical contract is stored in the opaque `spec.contract` and
+// `status.contract` fields, which Kubernetes stores but does not validate.
 package v1alpha1
 
 import (

@@ -14,6 +14,15 @@ limitations under the License.
 */
 
 // +k8s:openapi-gen=true
+
+// Package v1alpha1 contains the Kubernetes API types for the BlanketOps
+// Environments Build resource (v1alpha1).
+//
+// The Build CRD is a Kubernetes-native envelope around a transport-agnostic
+// Build contract. It owns the lifecycle of a build operation, including
+// source retrieval, image building via Shipwright, and artifact publishing.
+// The canonical contract is stored in the opaque `spec.contract` and
+// `status.contract` fields, which Kubernetes stores but does not validate.
 package v1alpha1
 
 import (
