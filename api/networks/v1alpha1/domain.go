@@ -14,6 +14,16 @@ limitations under the License.
 */
 
 // +k8s:openapi-gen=true
+
+// Package v1alpha1 contains the Kubernetes API types for the BlanketOps
+// Environments Domain resource (v1alpha1).
+//
+// The Domain CRD is a Kubernetes-native envelope around a transport-agnostic
+// Domain contract. It owns the mapping and TLS certificate lifecycle for an
+// application host — managing ACME certificate issuance (via cert-manager)
+// and optional mTLS enforcement for inter-service communication. The canonical
+// contract is stored in the opaque `spec.contract` and `status.contract`
+// fields, which Kubernetes stores but does not validate.
 package v1alpha1
 
 import (

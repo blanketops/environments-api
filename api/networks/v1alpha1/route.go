@@ -14,6 +14,17 @@ limitations under the License.
 */
 
 // +k8s:openapi-gen=true
+
+// Package v1alpha1 contains the Kubernetes API types for the BlanketOps
+// Environments Route resource (v1alpha1).
+//
+// The Route CRD is a Kubernetes-native envelope around a transport-agnostic
+// Route contract. It declares an application ingress trajectory — mapping
+// HTTP host/path rules to a target ServiceUnit. It materializes as a
+// Kubernetes Ingress, Knative DomainMapping, or Gateway API HTTPRoute
+// depending on the target runtime. The canonical contract is stored in the
+// opaque `spec.contract` and `status.contract` fields, which Kubernetes
+// stores but does not validate.
 package v1alpha1
 
 import (

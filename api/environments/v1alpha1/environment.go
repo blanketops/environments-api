@@ -14,6 +14,17 @@ limitations under the License.
 */
 
 // +k8s:openapi-gen=true
+
+// Package v1alpha1 contains the Kubernetes API types for the BlanketOps
+// Environments Environment resource (v1alpha1).
+//
+// The Environment CRD is a Kubernetes-native envelope around a transport-agnostic
+// Environment contract. It represents a versioned, isolated execution context
+// where applications run — the root of the delivery chain. It owns the secret
+// store binding and composes child resources (Build, Deployment, ServiceUnit,
+// Package, GitRepository, GitHubEvent, Route). The canonical contract is stored
+// in the opaque `spec.contract` and `status.contract` fields, which Kubernetes
+// stores but does not validate.
 package v1alpha1
 
 import (

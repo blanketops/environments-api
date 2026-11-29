@@ -14,6 +14,16 @@ limitations under the License.
 */
 
 // +k8s:openapi-gen=true
+
+// Package v1alpha1 contains the Kubernetes API types for the BlanketOps
+// Environments Package resource (v1alpha1).
+//
+// The Package CRD is a Kubernetes-native envelope around a transport-agnostic
+// Package contract. It represents a versioned delivery artifact that tracks
+// manifest state through kapp-controller. It manages a package repository
+// (OCI or Git) and an optional state repository for GitOps sync. The canonical
+// contract is stored in the opaque `spec.contract` and `status.contract`
+// fields, which Kubernetes stores but does not validate.
 package v1alpha1
 
 import (
