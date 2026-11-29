@@ -15,6 +15,15 @@ limitations under the License.
 
 // +k8s:openapi-gen=true
 
+// Package v1alpha1 contains the Kubernetes API types for the BlanketOps
+// Environments Deployment resource (v1alpha1).
+//
+// The Deployment CRD is a Kubernetes-native envelope around a transport-agnostic
+// Deployment contract. It owns the lifecycle of a deployment operation,
+// including manifest generation, GitOps repository management, and cluster
+// rollout via imperative or GitOps (Flux/Kustomize/Helm) reconciliation.
+// The canonical contract is stored in the opaque `spec.contract` and
+// `status.contract` fields, which Kubernetes stores but does not validate.
 package v1alpha1
 
 import (
