@@ -6,7 +6,9 @@
 import "github.com/blanketops/environments-api/api/events/v1alpha1"
 ```
 
-\+k8s:openapi\-gen=true
+Package v1alpha1 contains the Kubernetes API types for the BlanketOps Environments GitHubEvent resource \(v1alpha1\).
+
+The GitHubEvent CRD is a Kubernetes\-native envelope around a transport\-agnostic GitHubEvent contract. It represents an immutable log of an external Git platform webhook delivery \(e.g., push, pull\_request\) that can trigger downstream automation such as Build execution. The canonical contract is stored in the opaque \`spec.contract\` and \`status.contract\` fields, which Kubernetes stores but does not validate.
 
 ## Index
 

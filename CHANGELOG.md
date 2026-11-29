@@ -1,3 +1,21 @@
+## [0.4.6] - 2026-11-29
+
+### 🐛 Bug Fixes
+
+- *(docs)* Add package level code docs
+
+### 📚 Documentation
+
+- Auto-generate code documentation [skip ci] (#262)
+
+### ⚙️ Miscellaneous Tasks
+
+- Sync develop with main after release/v0.4.5
+
+### 💼 Other
+
+- Add npm-publish job with cosign signing, SLSA attestation, SBOM
+- Merge release/v0.4.6 into main
 ## [0.4.5] - 2026-11-29
 
 ### 🐛 Bug Fixes
@@ -13,6 +31,7 @@
 - Sync develop with main after release/v0.4.4
 - Switch self-hosted runners to GitHub-hosted ubuntu-latest
 - Install cosign/ko/crane/syft/buf on hosted runners
+- *(release)* Update changelog for v0.4.5 (#257)
 
 ### ◀️ Revert
 

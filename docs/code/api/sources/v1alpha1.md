@@ -6,7 +6,9 @@
 import "github.com/blanketops/environments-api/api/sources/v1alpha1"
 ```
 
-\+k8s:openapi\-gen=true
+Package v1alpha1 contains the Kubernetes API types for the BlanketOps Environments GitRepository resource \(v1alpha1\).
+
+The GitRepository CRD is a Kubernetes\-native envelope around a transport\-agnostic GitRepository contract. It declares an external Git source \(GitHub, GitLab, etc.\) observed by the delivery controller — managing provider webhook registration, repository authentication, and commit revision tracking. The canonical contract is stored in the opaque \`spec.contract\` and \`status.contract\` fields, which Kubernetes stores but does not validate.
 
 \+kubebuilder:object:generate=true \+groupName=sources.blanketops.dev
 

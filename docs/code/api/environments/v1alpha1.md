@@ -6,15 +6,27 @@
 import "github.com/blanketops/environments-api/api/environments/v1alpha1"
 ```
 
-\+k8s:openapi\-gen=true
+Package v1alpha1 contains the Kubernetes API types for the BlanketOps Environments Build resource \(v1alpha1\).
 
-\+k8s:openapi\-gen=true
+The Build CRD is a Kubernetes\-native envelope around a transport\-agnostic Build contract. It owns the lifecycle of a build operation, including source retrieval, image building via Shipwright, and artifact publishing. The canonical contract is stored in the opaque \`spec.contract\` and \`status.contract\` fields, which Kubernetes stores but does not validate.
+
+Package v1alpha1 contains the Kubernetes API types for the BlanketOps Environments Deployment resource \(v1alpha1\).
+
+The Deployment CRD is a Kubernetes\-native envelope around a transport\-agnostic Deployment contract. It owns the lifecycle of a deployment operation, including manifest generation, GitOps repository management, and cluster rollout via imperative or GitOps \(Flux/Kustomize/Helm\) reconciliation. The canonical contract is stored in the opaque \`spec.contract\` and \`status.contract\` fields, which Kubernetes stores but does not validate.
+
+Package v1alpha1 contains the Kubernetes API types for the BlanketOps Environments Environment resource \(v1alpha1\).
+
+The Environment CRD is a Kubernetes\-native envelope around a transport\-agnostic Environment contract. It represents a versioned, isolated execution context where applications run — the root of the delivery chain. It owns the secret store binding and composes child resources \(Build, Deployment, ServiceUnit, Package, GitRepository, GitHubEvent, Route\). The canonical contract is stored in the opaque \`spec.contract\` and \`status.contract\` fields, which Kubernetes stores but does not validate.
 
 \+kubebuilder:object:generate=true \+groupName=environments.blanketops.dev
 
-\+k8s:openapi\-gen=true
+Package v1alpha1 contains the Kubernetes API types for the BlanketOps Environments Package resource \(v1alpha1\).
 
-\+k8s:openapi\-gen=true
+The Package CRD is a Kubernetes\-native envelope around a transport\-agnostic Package contract. It represents a versioned delivery artifact that tracks manifest state through kapp\-controller. It manages a package repository \(OCI or Git\) and an optional state repository for GitOps sync. The canonical contract is stored in the opaque \`spec.contract\` and \`status.contract\` fields, which Kubernetes stores but does not validate.
+
+Package v1alpha1 contains the Kubernetes API types for the BlanketOps Environments ServiceUnit resource \(v1alpha1\).
+
+The ServiceUnit CRD is a Kubernetes\-native envelope around a transport\-agnostic ServiceUnit contract. It represents a single declarative deployable workload layout with either a static image or a build reference. It materializes as a Kubernetes Deployment/Service or Knative Service depending on the target runtime. The canonical contract is stored in the opaque \`spec.contract\` and \`status.contract\` fields, which Kubernetes stores but does not validate.
 
 ## Index
 
