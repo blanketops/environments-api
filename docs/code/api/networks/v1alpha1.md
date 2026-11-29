@@ -6,11 +6,15 @@
 import "github.com/blanketops/environments-api/api/networks/v1alpha1"
 ```
 
-\+k8s:openapi\-gen=true
+Package v1alpha1 contains the Kubernetes API types for the BlanketOps Environments Domain resource \(v1alpha1\).
+
+The Domain CRD is a Kubernetes\-native envelope around a transport\-agnostic Domain contract. It owns the mapping and TLS certificate lifecycle for an application host — managing ACME certificate issuance \(via cert\-manager\) and optional mTLS enforcement for inter\-service communication. The canonical contract is stored in the opaque \`spec.contract\` and \`status.contract\` fields, which Kubernetes stores but does not validate.
 
 \+kubebuilder:object:generate=true \+groupName=networks.blanketops.dev
 
-\+k8s:openapi\-gen=true
+Package v1alpha1 contains the Kubernetes API types for the BlanketOps Environments Route resource \(v1alpha1\).
+
+The Route CRD is a Kubernetes\-native envelope around a transport\-agnostic Route contract. It declares an application ingress trajectory — mapping HTTP host/path rules to a target ServiceUnit. It materializes as a Kubernetes Ingress, Knative DomainMapping, or Gateway API HTTPRoute depending on the target runtime. The canonical contract is stored in the opaque \`spec.contract\` and \`status.contract\` fields, which Kubernetes stores but does not validate.
 
 ## Index
 
