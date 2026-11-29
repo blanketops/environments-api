@@ -1,8 +1,32 @@
+## [0.4.5] - 2026-11-29
+
+### 🐛 Bug Fixes
+
+- *(api)* Restore the status subresource on every CRD
+- *(release)* Sign, attest and publish the CRD release again
+
+### ⚙️ Miscellaneous Tasks
+
+- Sync CRDs into environments-install through the admin bot
+- Trigger the CRD sync on tag push
+- *(ci)* Bump blanketops/environments-bots from 0.1.0 to 0.1.1
+- Sync develop with main after release/v0.4.4
+- Switch self-hosted runners to GitHub-hosted ubuntu-latest
+- Install cosign/ko/crane/syft/buf on hosted runners
+
+### ◀️ Revert
+
+- Restore self-hosted runners (billing blocks hosted runners)
+
+### 💼 Other
+
+- Merge release/v0.4.5 into main
 ## [0.4.4] - 2026-11-12
 
 ### ⚙️ Miscellaneous Tasks
 
 - Sync develop with main after release/v0.4.3
+- *(release)* Update changelog for v0.4.4 (#243)
 
 ### 💼 Other
 
