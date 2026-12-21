@@ -57,7 +57,7 @@ jobs:
         run: mage manifests
 
       - name: admin sync
-        uses: blanketops/environments-bots/.github/actions/admin@v0.1.1
+        uses: blanketops/environments-bots/.github/actions/admin@v0.1.2
         with:
           source-dir: config/crd/bases
           dest-path: config/crd/bases
